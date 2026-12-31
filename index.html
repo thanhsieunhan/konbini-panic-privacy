@@ -7,18 +7,43 @@
 <style>
 body { font-family: Segoe UI, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.55; color: #2b2d42; }
 h1 { font-size: 1.6rem; }
+a { overflow-wrap: anywhere; }
+.delete { border: 2px solid #c8553d; border-radius: 10px; padding: 4px 18px; margin: 24px 0; scroll-margin-top: 16px; }
+.delete h2 { color: #a63f2a; }
+.delete h3 { font-size: 1rem; margin-bottom: 0; }
+.delete li { margin: 4px 0; }
 </style>
 </head>
 <body>
 <h1>Chính sách quyền riêng tư</h1>
-<p>Cập nhật: 29/12/2026. Áp dụng cho game <strong>Konbini Panic</strong> (gói <code>com.konbinipanic.mart</code>).</p>
+<p><strong>Xóa tài khoản:</strong> <a href="#xoa-tai-khoan">Tiếng Việt</a> · <a href="#delete-account-ja" lang="ja">アカウントの削除</a> · <a href="#delete-account" lang="en">Delete your account</a></p>
+<p>Cập nhật: 31/12/2026. Áp dụng cho game <strong>Konbini Panic</strong> (gói <code>com.konbinipanic.mart</code>).</p>
 <h2>Chơi game và dữ liệu trên máy</h2>
 <p>Chơi game không cần tài khoản. Tiến độ tiệm chỉ nằm trên máy. Tiến độ chơi, tiến độ học, phiên đăng nhập, số lượt xem quảng cáo và cài đặt được lưu trên thiết bị; gỡ game sẽ xóa dữ liệu này. Game không gắn SDK phân tích.</p>
 <h2>Tài khoản học</h2>
 <p>Khi tài khoản học được bật, bạn đăng nhập bằng email để học. Email, mã người dùng và sổ học tiếng Nhật được lưu trên Google Firebase để đăng nhập và đồng bộ giữa các máy. Mật khẩu gửi thẳng tới Firebase; game không lưu lại.</p>
-<p>Trong Cài đặt → Tài khoản học, bạn có thể xóa tài khoản và sổ học trên máy chủ. Để yêu cầu xóa qua web, gửi email từ địa chỉ đã đăng ký tới <a href="mailto:super.developer.1995@gmail.com?subject=Account%20deletion%20request">super.developer.1995@gmail.com</a>. Không gửi mật khẩu. Dữ liệu trên thiết bị không tự xóa khi xóa trên máy chủ.</p>
+<p>Khi bạn đăng ký hoặc đăng nhập, Firebase cũng ghi địa chỉ IP và thông tin trình duyệt / thiết bị gửi kèm (user agent) để bảo mật và chống lạm dụng. Theo Google, địa chỉ IP này được giữ trong vài tuần. Game không dùng địa chỉ IP để xác định vị trí của bạn.</p>
+<section class="delete" id="xoa-tai-khoan">
+<h2>Xóa tài khoản Konbini Panic</h2>
+<h3>Cách 1: xóa ngay trong game</h3>
+<ol>
+<li>Đăng nhập, rồi mở <strong>Cài đặt → Tài khoản học</strong>.</li>
+<li>Bấm <strong>Xóa tài khoản</strong>.</li>
+<li>Nhập mật khẩu và bấm <strong>Xóa vĩnh viễn</strong>.</li>
+</ol>
+<h3>Cách 2: yêu cầu qua email, không cần cài game</h3>
+<p>Gửi email từ địa chỉ đã đăng ký tới <a href="mailto:super.developer.1995@gmail.com?subject=Konbini%20Panic%20-%20Account%20deletion%20request">super.developer.1995@gmail.com</a>, ghi rõ bạn muốn xóa tài khoản Konbini Panic. Không gửi mật khẩu.</p>
+<h3>Dữ liệu bị xóa</h3>
+<p>Email, mã người dùng, thông tin đăng nhập và sổ học tiếng Nhật trên máy chủ. Không thể khôi phục sau khi xóa.</p>
+<h3>Dữ liệu còn lại</h3>
+<ul>
+<li>Tiến độ tiệm và sổ học trên thiết bị của bạn. Gỡ game để xóa phần này.</li>
+<li>Bản sao lưu thông tin đăng nhập ở Firebase: theo Google, được xóa trong vòng 180 ngày.</li>
+<li>Địa chỉ IP do Firebase ghi: được giữ trong vài tuần như nêu ở trên.</li>
+</ul>
+</section>
 <h2>Quảng cáo có thưởng</h2>
-<p>Khi bật, quảng cáo tùy chọn do Google AdMob cung cấp chỉ phát khi bạn chọn xem để nhận thưởng. AdMob có thể dùng mã quảng cáo, địa chỉ IP và dữ liệu  lượt xem. Ở nơi luật yêu cầu, bạn được hỏi ý kiến trước.</p>
+<p>Khi bật, quảng cáo tùy chọn do Google AdMob cung cấp chỉ phát khi bạn chọn xem để nhận thưởng. AdMob có thể dùng mã quảng cáo, địa chỉ IP và dữ liệu lượt xem. Ở nơi luật yêu cầu, bạn được hỏi ý kiến trước.</p>
 <h2>Thiết bị và giọng đọc</h2>
 <p>Game không xin quyền vị trí, danh bạ, máy ảnh hay micro. Nút Nghe dùng giọng đọc của thiết bị để đọc câu mẫu; chính sách của nhà cung cấp giọng đọc được áp dụng.</p>
 <h2>Độ tuổi và liên hệ</h2>
@@ -26,21 +51,58 @@ h1 { font-size: 1.6rem; }
 <hr>
 <section lang="ja">
 <h1>プライバシーポリシー</h1>
-<p>更新日: 2026年12月29日。対象: Konbini Panic。</p>
+<p>更新日: 2026年12月31日。対象: Konbini Panic。</p>
 <p>ゲームのプレイにアカウントは不要です。店の進行状況は端末内にのみ保存されます。ゲームと学習の進行状況、ログインセッション、広告の視聴回数、設定は端末に保存され、ゲームを削除すると消えます。分析SDKは使用していません。</p>
 <p>学習アカウントが有効な場合、学習にはメールでのログインが必要です。メールアドレス、ユーザーID、学習ノートはログインと同期のためGoogle Firebaseに保存されます。パスワードはFirebaseに直接送信され、ゲームには保存されません。</p>
-<p>設定 → 学習アカウントからアカウントとサーバー上の学習ノートを削除できます。ウェブからの削除依頼は登録アドレスから super.developer.1995@gmail.com へ。パスワードは送らないでください。端末内のデータは自動的に消えません。</p>
+<p>登録またはログインの際、Firebaseはセキュリティと不正利用防止のため、IPアドレスとユーザーエージェント（ブラウザや端末の情報）も記録します。Googleによると、このIPアドレスは数週間保存されます。ゲームがIPアドレスから位置を特定することはありません。</p>
+<section class="delete" id="delete-account-ja">
+<h2>Konbini Panic アカウントの削除</h2>
+<h3>方法1: ゲーム内で削除する</h3>
+<ol>
+<li>ログインし、<strong>設定 → 学習アカウント</strong>を開きます。</li>
+<li><strong>アカウントを削除</strong>を押します。</li>
+<li>パスワードを入力し、<strong>完全に削除</strong>を押します。</li>
+</ol>
+<h3>方法2: メールで依頼する（ゲームのインストールは不要）</h3>
+<p>登録したアドレスから <a href="mailto:super.developer.1995@gmail.com?subject=Konbini%20Panic%20-%20Account%20deletion%20request">super.developer.1995@gmail.com</a> へ、Konbini Panicのアカウント削除を希望する旨をお送りください。パスワードは送らないでください。</p>
+<h3>削除されるデータ</h3>
+<p>サーバー上のメールアドレス、ユーザーID、ログイン情報、学習ノート。削除後は復元できません。</p>
+<h3>残るデータ</h3>
+<ul>
+<li>端末内の店の進行状況と学習ノート。ゲームを削除すると消えます。</li>
+<li>Firebaseのログイン情報のバックアップ: Googleによると180日以内に削除されます。</li>
+<li>Firebaseが記録したIPアドレス: 上記のとおり数週間保存されます。</li>
+</ul>
+</section>
 <p>広告が有効な場合、任意のリワード広告は視聴を選んだときにGoogle AdMobが提供します。AdMobは広告ID、IPアドレス、視聴データを使用する場合があります。法律で必要な地域では事前に同意を求めます。</p>
 <p>位置情報、連絡先、カメラ、マイクの権限は求めません。「Nghe」は端末の読み上げ機能で例文を読みます。提供元のポリシーが適用されます。対象は13歳以上です。お問い合わせ: super.developer.1995@gmail.com。</p>
 </section>
 <hr>
 <section lang="en">
 <h1>Privacy policy</h1>
-<p>Updated 29 December 2026. This policy applies to Konbini Panic (com.konbinipanic.mart).</p>
+<p>Updated 31 December 2026. This policy applies to Konbini Panic (com.konbinipanic.mart).</p>
 <p>Playing the game does not require an account. Shop progress stays on the device. Game and learning progress, sign-in session, ad view counts and settings are stored on the device and removed when the game is uninstalled. No analytics SDK is used.</p>
 <p>When learning accounts are enabled, learning requires email sign-in. Email, user ID and Japanese learning book are stored in Google Firebase for sign-in and synchronization. Passwords go directly to Firebase and are not stored by the game.</p>
-<h2>Account deletion</h2>
-<p>Delete your account and server-side learning book in Settings → Learning account. To request deletion via the web, email super.developer.1995@gmail.com from your registered address. Do not send your password. Server-side deletion does not automatically delete data on your device.</p>
+<p>When you sign up or sign in, Firebase also records your IP address and user agent (browser or device information) for security and to prevent abuse. According to Google, these IP addresses are kept for a few weeks. The game does not use your IP address to determine your location.</p>
+<section class="delete" id="delete-account">
+<h2>Delete your Konbini Panic account</h2>
+<h3>Option 1: delete it in the game</h3>
+<ol>
+<li>Sign in, then open <strong>Settings → Learning account</strong> (設定 → 学習アカウント).</li>
+<li>Tap <strong>Delete account</strong> (アカウントを削除).</li>
+<li>Enter your password and tap <strong>Delete permanently</strong> (完全に削除).</li>
+</ol>
+<h3>Option 2: request it by email, without installing the game</h3>
+<p>Email <a href="mailto:super.developer.1995@gmail.com?subject=Konbini%20Panic%20-%20Account%20deletion%20request">super.developer.1995@gmail.com</a> from your registered address and say that you want your Konbini Panic account deleted. Do not send your password.</p>
+<h3>Data that is deleted</h3>
+<p>Your email address, user ID, sign-in information and Japanese learning book on the server. This cannot be undone.</p>
+<h3>Data that remains</h3>
+<ul>
+<li>Shop progress and the learning book on your device. Uninstall the game to remove them.</li>
+<li>Firebase backups of sign-in information: removed within 180 days, according to Google.</li>
+<li>IP addresses recorded by Firebase: kept for a few weeks, as described above.</li>
+</ul>
+</section>
 <p>When enabled, optional rewarded ads are provided by Google AdMob and play only when you choose to watch. AdMob may use the advertising ID, IP address and viewing data. Consent is requested where required by law.</p>
 <p>The game does not request location, contacts, camera or microphone permissions. Nghe uses the device text-to-speech provider to read sample sentences. The provider's policy applies. The game is intended for ages 13 and up. Contact: super.developer.1995@gmail.com.</p>
 </section>
